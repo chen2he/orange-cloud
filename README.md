@@ -8,7 +8,7 @@
 
 <a href="https://apps.apple.com/app/id6779323783"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download Orange Cloud on the App Store" height="54" /></a>
 <a href="https://play.google.com/store/apps/details?id=jiamin.chen.orangecloud"><img src="apps/web/public/play/en.svg" alt="Get Orange Cloud on Google Play" height="54" /></a>
-<a href="https://appgallery.huawei.com/app/detail?id=ltd.zhe.orange_cloud">Get Orange Cloud for HarmonyOS on AppGallery</a>
+<a href="https://appgallery.huawei.com/app/detail?id=ltd.zhe.orange_cloud"><img src="apps/web/public/appgallery/black.png" alt="Get Orange Cloud for HarmonyOS on AppGallery" height="54" /></a>
 
 <a href="https://apps.apple.com/app/id6779323783"><img src="https://o-c.do/api/ranks/badge" alt="Orange Cloud App Store rank" height="20" /></a>
 

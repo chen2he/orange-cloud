@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getCloudflareContext } from "@opennextjs/cloudflare";
 import { NotificationVerifyError, verifyNotification } from "@/lib/appstore/verify";
-import { APPLE_FORWARD_URL, forwardRawNotification } from "@/lib/appstore/forward";
+import { forwardRawNotification } from "@/lib/appstore/forward";
 import { processNotification } from "@/lib/appstore/store";
 import { notifyAppleEvent } from "@/lib/appstore/notify";
 import {
@@ -66,10 +66,10 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
 
 	// 4) 原封不动转发一份给外部 webhook（fire-and-forget，不影响给 Apple 的响应）。
 	//    放在验签之后，避免把伪造请求中继出去；重复通知照转，转发端自行去重。
-	//    ASC_FORWARD_URL 可覆盖地址，置空字符串则停用。
+	//    仅在显式配置 ASC_FORWARD_URL 时转发；缺少配置时停用，避免部署覆盖变量后发往默认地址。
 	{
 		const cfg = env as { ASC_FORWARD_URL?: string };
-		const url = cfg.ASC_FORWARD_URL ?? APPLE_FORWARD_URL;
+		const url = cfg.ASC_FORWARD_URL ?? "";
 		if (url) {
 			ctx.waitUntil(
 				forwardRawNotification(rawBody, {

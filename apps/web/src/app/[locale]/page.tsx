@@ -435,7 +435,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 									coming={APP_STORE_COMING}
 								/>
 								<AndroidBadge locale={locale} strings={buy.download} />
-								<HarmonyBadge locale={locale} />
+								<HarmonyBadge locale={locale} variant="white" />
 							</div>
 							<p className="mt-5 text-[13px] t-tertiary">{t("cta.requirement")}</p>
 						</Reveal>
