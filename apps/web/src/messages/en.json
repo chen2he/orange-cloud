@@ -133,6 +133,11 @@
 		"body": "Follow an app's Top Free and Top Paid position, get a push the moment it moves, and read revenue straight from your own App Store Connect — not a third-party estimate. On iPhone, iPad and Mac.",
 		"cta": "Take a look"
 	},
+	"usage": {
+		"name": "usAge",
+		"tagline": "AI usage and limits at a glance",
+		"body": "Track Codex, Claude, Cursor and other AI services in one place: usage, remaining balance and reset times, with home screen widgets. Credentials stay on your device."
+	},
 	"changelog": {
 		"title": "Release history",
 		"sub": "Orange Cloud is now on the App Store. Here's the release history — or join TestFlight for early access to upcoming builds.",

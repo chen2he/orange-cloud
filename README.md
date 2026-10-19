@@ -89,6 +89,10 @@ Follow the [Telegram channel](https://t.me/orange_cloud_channel) for release not
 
 If Orange Cloud is useful to you, you can support the project on [Ko-fi](https://ko-fi.com/chen2he) ☕. It's entirely optional — the app stays free and open source either way.
 
+### Another app from the developer
+
+[usAge](https://tryusage.app) puts your AI service usage in one place. See how much of your Codex, Claude, Cursor, and other limits you have used, when they reset, and what balance remains. Home screen widgets keep the numbers in view; service credentials stay on your device.
+
 ### Building from source
 
 1. **Xcode 26 or later.** Open `apps/ios/Orange Cloud/Orange Cloud.xcodeproj`. The app targets iOS 17 and watchOS 10.6, with an embedded Apple Watch companion app.
@@ -165,6 +169,10 @@ orange-cloud/
 关注 [Telegram 频道](https://t.me/orange_cloud_channel)，获取版本更新、项目动态与发布公告。
 
 如果 Orange Cloud 对你有帮助，欢迎在 [Ko-fi](https://ko-fi.com/chen2he) 上请作者喝杯咖啡 ☕。这完全是自愿的——无论是否赞助，App 始终免费且开源。
+
+### 开发者的另一款应用
+
+[usAge](https://tryusage.app/zh-Hans) 把 Codex、Claude、Cursor 等 AI 服务的用量放在一起，随时查看已用额度、重置时间和剩余余额。桌面小组件让这些数字抬头可见；服务凭证只保存在你的设备上。
 
 ### 自行编译
 

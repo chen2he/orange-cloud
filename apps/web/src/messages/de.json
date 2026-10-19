@@ -168,6 +168,11 @@
 		"body": "Verfolge die Platzierung einer App in den Gratis- und Bezahl-Charts, lass dich benachrichtigen, sobald sie sich bewegt, und sieh Umsätze direkt aus deinem eigenen App Store Connect statt aus einer Schätzung Dritter. Für iPhone, iPad und Mac.",
 		"cta": "Mal ansehen"
 	},
+	"usage": {
+		"name": "usAge",
+		"tagline": "KI-Nutzung und Limits auf einen Blick",
+		"body": "Sieh Nutzung, Guthaben und Rücksetzzeiten von Codex, Claude, Cursor und weiteren KI-Diensten an einem Ort – auch mit Widgets. Zugangsdaten bleiben auf deinem Gerät."
+	},
 	"changelog": {
 		"title": "Versionsverlauf",
 		"sub": "Orange Cloud ist jetzt im App Store. Hier ist der Versionsverlauf — oder tritt TestFlight bei für frühen Zugang zu kommenden Builds.",

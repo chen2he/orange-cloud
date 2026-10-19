@@ -133,6 +133,11 @@
 		"body": "追蹤一款 App 在免費榜與付費榜上的名次，排名一有變動即時通知；收入數字直接讀自你自己的 App Store Connect，並非第三方估算。支援 iPhone、iPad 及 Mac。",
 		"cta": "去看看"
 	},
+	"usage": {
+		"name": "usAge",
+		"tagline": "一眼睇清 AI 額度",
+		"body": "將 Codex、Claude、Cursor 等 AI 服務集中一齊，隨時查看用量、餘額及重設時間，仲可以放到桌面小工具。憑證保存在你的裝置上。"
+	},
 	"changelog": {
 		"title": "更新歷史",
 		"sub": "Orange Cloud 已在 App Store 上架。以下是歷次更新——亦可加入 TestFlight 搶先體驗後續版本。",

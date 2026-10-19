@@ -168,6 +168,11 @@
 		"body": "Bir uygulamanın ücretsiz ve ücretli listelerdeki sırasını izleyin, sıra değiştiği anda bildirim alın ve geliri üçüncü taraf tahmini yerine doğrudan kendi App Store Connect hesabınızdan görün. iPhone, iPad ve Mac için.",
 		"cta": "Bir göz atın"
 	},
+	"usage": {
+		"name": "usAge",
+		"tagline": "Yapay zekâ kullanımın ve limitlerin tek bakışta",
+		"body": "Codex, Claude, Cursor ve diğer yapay zekâ hizmetlerinin kullanımını, bakiyesini ve sıfırlanma zamanını tek yerde, ana ekran araçlarıyla da gör. Kimlik bilgilerin cihazında kalır."
+	},
 	"changelog": {
 		"title": "Sürüm geçmişi",
 		"sub": "Orange Cloud artık App Store’da. İşte sürüm geçmişi — veya yaklaşan sürümlere erken erişim için TestFlight’a katılın.",

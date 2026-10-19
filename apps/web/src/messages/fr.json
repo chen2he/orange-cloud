@@ -168,6 +168,11 @@
 		"body": "Suivez la position d’une app dans les classements gratuits et payants, recevez une notification dès qu’elle bouge, et consultez des revenus lus directement depuis votre propre App Store Connect, pas une estimation tierce. Sur iPhone, iPad et Mac.",
 		"cta": "Y jeter un œil"
 	},
+	"usage": {
+		"name": "usAge",
+		"tagline": "Vos quotas d’IA en un coup d’œil",
+		"body": "Retrouvez l’utilisation, le solde et les heures de réinitialisation de Codex, Claude, Cursor et d’autres services d’IA au même endroit, avec des widgets. Vos identifiants restent sur votre appareil."
+	},
 	"changelog": {
 		"title": "Historique des versions",
 		"sub": "Orange Cloud est maintenant sur l’App Store. Voici l’historique des versions — ou rejoignez TestFlight pour un accès anticipé aux prochaines builds.",

@@ -133,6 +133,11 @@
 		"body": "App の無料・有料ランキングでの順位を追いかけ、動いた瞬間に通知。売上は第三者の推計ではなく、あなた自身の App Store Connect から直接読み込みます。iPhone・iPad・Mac に対応。",
 		"cta": "見てみる"
 	},
+	"usage": {
+		"name": "usAge",
+		"tagline": "AI の利用量と残り枠をひと目で",
+		"body": "Codex、Claude、Cursor などの利用量、残高、リセット時刻を一か所で確認。ホーム画面のウィジェットにも表示できます。認証情報は端末内に保存されます。"
+	},
 	"changelog": {
 		"title": "リリース履歴",
 		"sub": "Orange Cloud は App Store で公開中です。これまでのリリース履歴をどうぞ。今後のビルドを試すには TestFlight にもご参加いただけます。",

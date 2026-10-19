@@ -133,6 +133,11 @@
 		"body": "Acompanhe a posição de um app nas listas de gratuitos e pagos, receba uma notificação assim que ela muda e veja a receita lida direto do seu próprio App Store Connect, não uma estimativa de terceiros. Para iPhone, iPad e Mac.",
 		"cta": "Dar uma olhada"
 	},
+	"usage": {
+		"name": "usAge",
+		"tagline": "Seus limites de IA num só lugar",
+		"body": "Veja uso, saldo e tempo até a renovação do Codex, Claude, Cursor e outros serviços de IA, inclusive em widgets. Suas credenciais ficam no dispositivo."
+	},
 	"changelog": {
 		"title": "Histórico de versões",
 		"sub": "O Orange Cloud já está na App Store. Este é o histórico de versões; você também pode entrar no TestFlight para testar as próximas builds antes de todo mundo.",

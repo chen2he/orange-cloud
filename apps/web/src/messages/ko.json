@@ -133,6 +133,11 @@
 		"body": "앱의 무료·유료 차트 순위를 추적하고 변동이 생기는 순간 알림을 보냅니다. 수익은 제3자 추정치가 아니라 본인의 App Store Connect에서 직접 읽어 옵니다. iPhone, iPad, Mac 지원.",
 		"cta": "보러 가기"
 	},
+	"usage": {
+		"name": "usAge",
+		"tagline": "AI 사용량과 한도를 한눈에",
+		"body": "Codex, Claude, Cursor 등 AI 서비스의 사용량, 잔액, 초기화 시간을 한곳에서 확인하고 홈 화면 위젯에도 표시하세요. 인증 정보는 기기에만 저장됩니다."
+	},
 	"changelog": {
 		"title": "업데이트 기록",
 		"sub": "Orange Cloud가 App Store에 출시되었습니다. 아래는 버전 기록입니다. 다음 빌드를 먼저 써 보려면 TestFlight에도 참여할 수 있습니다.",
