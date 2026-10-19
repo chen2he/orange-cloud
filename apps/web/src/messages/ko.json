@@ -5,7 +5,7 @@
 	},
 	"meta": {
 		"title": "Orange Cloud — Cloudflare를 한눈에",
-		"description": "iPhone과 iPad를 위한 네이티브 Cloudflare 클라이언트. 공식 OAuth 로그인, 도메인·DNS·트래픽 분석·Workers 실시간 로그와 R2·D1·KV 스토리지를 한 손에.",
+		"description": "iPhone, iPad, Android, HarmonyOS용 네이티브 Cloudflare 클라이언트. 공식 OAuth 로그인으로 도메인, DNS, 트래픽 분석, Workers, R2·D1·KV 스토리지를 관리하세요.",
 		"keywords": "cloudflare,dns,도메인,cdn,workers,서버,보안,방화벽,waf,r2,d1,kv,터널,분석,ssl,캐시,서버리스,개발"
 	},
 	"header": {
@@ -24,11 +24,16 @@
 		"alt": "Orange Cloud — 파워 유저를 위한 오픈소스 Cloudflare 도우미 | Product Hunt"
 	},
 	"hero": {
-		"kicker": "iPhone, iPad, Android를 위한 네이티브 앱",
+		"kicker": "iPhone, iPad, Android, HarmonyOS를 위한 네이티브 앱",
 		"title1": "Cloudflare를,",
 		"title2": "한눈에",
 		"sub": "도메인, DNS, 분석, Workers 로그와 스토리지를 하루의 시간에 따라 물드는 하늘에 담았습니다. 공식 OAuth 로그인으로 API 토큰을 붙여 넣을 필요가 없습니다.",
-		"note": "iOS 17.0+ / Android 9+ · 무료 다운로드, Pro는 선택"
+		"note": "iOS 17.0+ / Android 9+ / HarmonyOS 6.0+ · 무료 다운로드, Pro는 선택"
+	},
+	"harmony": {
+		"title": "HarmonyOS 버전 출시",
+		"body": "ArkTS + ArkUI로 만든 네이티브 앱을 Huawei AppGallery에서 다운로드할 수 있습니다. HarmonyOS에서 도메인, DNS, Workers, 스토리지와 보안을 관리하세요.",
+		"cta": "AppGallery에서 보기"
 	},
 	"phone": {
 		"greetMorning": "좋은 아침이에요, Jiamin",
@@ -119,7 +124,7 @@
 	"cta": {
 		"title": "Cloudflare를 주머니 속에",
 		"sub": "오늘 밤의 하늘이 이미 앱에서 기다리고 있습니다.",
-		"requirement": "iOS 17.0+ 또는 Android 9+ 필요 · iPhone, iPad, Android 지원"
+		"requirement": "iOS 17.0+, Android 9+ 또는 HarmonyOS 6.0+ 필요"
 	},
 	"sibling": {
 		"eyebrow": "같은 개발자의 다른 앱",

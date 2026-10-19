@@ -5,7 +5,7 @@
 	},
 	"meta": {
 		"title": "Orange Cloud — Cloudflare الخاص بك بلمحة",
-		"description": "عميل أصلي لـ Cloudflare: تسجيل دخول OAuth رسمي، النطاقات، DNS، تحليلات الزيارات، سجلات Workers الحية وتخزين R2 · D1 · KV على iPhone وiPad وAndroid.",
+		"description": "عميل Cloudflare أصلي لـ iPhone وiPad وAndroid وHarmonyOS: تسجيل دخول OAuth رسمي، النطاقات وDNS وتحليلات الزيارات وWorkers وتخزين R2 · D1 · KV.",
 		"keywords": "cloudflare,dns,domain,workers,cdn,waf,r2,serverless,analytics,ssl,tunnel,website,devops,kv,d1"
 	},
 	"header": {
@@ -24,11 +24,16 @@
 		"alt": "Orange Cloud — رفيق Cloudflare مفتوح المصدر للمستخدمين المتقدمين | Product Hunt"
 	},
 	"hero": {
-		"kicker": "أصلي لـ iPhone وiPad وAndroid",
+		"kicker": "أصلي لـ iPhone وiPad وAndroid وHarmonyOS",
 		"title1": "Cloudflare الخاص بك،",
 		"title2": "بلمحة واحدة",
 		"sub": "النطاقات وDNS والتحليلات وسجلات Workers والتخزين، ضمن سماء تتبع وقت اليوم. تسجيل دخول OAuth رسمي — دون لصق رموز API.",
-		"note": "iOS 17.0+ / Android 9+ · تنزيل مجاني، Pro اختياري"
+		"note": "iOS 17.0+ / Android 9+ / HarmonyOS 6.0+ · تنزيل مجاني، Pro اختياري"
+	},
+	"harmony": {
+		"title": "متاح الآن على HarmonyOS",
+		"body": "التطبيق الأصلي المبني باستخدام ArkTS وArkUI متاح على Huawei AppGallery. أدر النطاقات وDNS وWorkers والتخزين والأمان على HarmonyOS.",
+		"cta": "عرضه في AppGallery"
 	},
 	"phone": {
 		"greetMorning": "صباح الخير يا جيامين",
@@ -154,7 +159,7 @@
 	"cta": {
 		"title": "ضع Cloudflare في جيبك",
 		"sub": "سماء الليلة بانتظارك في التطبيق.",
-		"requirement": "يتطلب iOS 17.0+ أو Android 9+ · iPhone وiPad وAndroid"
+		"requirement": "يتطلب iOS 17.0+ أو Android 9+ أو HarmonyOS 6.0+"
 	},
 	"sibling": {
 		"eyebrow": "تطبيق آخر من المطوّر نفسه",

@@ -5,7 +5,7 @@
 	},
 	"meta": {
 		"title": "Orange Cloud — Tu Cloudflare, de un vistazo",
-		"description": "Cliente nativo de Cloudflare para iOS: inicio de sesión con OAuth oficial, dominios, DNS, análisis de tráfico, registros en vivo de Workers y almacenamiento R2 · D1 · KV en iPhone y iPad.",
+		"description": "Cliente nativo de Cloudflare para iPhone, iPad, Android y HarmonyOS: OAuth oficial, dominios, DNS, análisis de tráfico, Workers y almacenamiento R2 · D1 · KV.",
 		"keywords": "cloudflare,dns,dominio,workers,cdn,waf,r2,serverless,análisis,ssl,túnel,servidor,sitio,kv,d1"
 	},
 	"header": {
@@ -24,11 +24,16 @@
 		"alt": "Orange Cloud — el complemento de Cloudflare de código abierto para usuarios avanzados | Product Hunt"
 	},
 	"hero": {
-		"kicker": "Nativa para iPhone, iPad y Android",
+		"kicker": "Nativa para iPhone, iPad, Android y HarmonyOS",
 		"title1": "Tu Cloudflare,",
 		"title2": "de un vistazo",
 		"sub": "Dominios, DNS, análisis, registros de Workers y almacenamiento, en un cielo que sigue la hora del día. Inicio de sesión con OAuth oficial, sin pegar tokens de API.",
-		"note": "iOS 17.0+ / Android 9+ · Descarga gratis, Pro opcional"
+		"note": "iOS 17.0+ / Android 9+ / HarmonyOS 6.0+ · Descarga gratis, Pro opcional"
+	},
+	"harmony": {
+		"title": "Ya disponible en HarmonyOS",
+		"body": "La app nativa desarrollada con ArkTS + ArkUI ya está en Huawei AppGallery. Administra dominios, DNS, Workers, almacenamiento y seguridad desde HarmonyOS.",
+		"cta": "Ver en AppGallery"
 	},
 	"phone": {
 		"greetMorning": "Buenos días, Jiamin",
@@ -119,7 +124,7 @@
 	"cta": {
 		"title": "Lleva Cloudflare en el bolsillo",
 		"sub": "El cielo de esta noche ya te espera en la app.",
-		"requirement": "Requiere iOS 17.0+ o Android 9+ · iPhone, iPad y Android"
+		"requirement": "Requiere iOS 17.0+, Android 9+ o HarmonyOS 6.0+"
 	},
 	"sibling": {
 		"eyebrow": "También del mismo desarrollador",

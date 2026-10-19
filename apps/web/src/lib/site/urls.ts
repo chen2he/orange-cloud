@@ -25,7 +25,7 @@ export type SiteUrlEntry = {
  * 既不真实，也没法用来判断该不该推送 IndexNow。
  */
 const STATIC_PAGES: { path: string; updated: string }[] = [
-	{ path: "", updated: "2026-08-08" },
+	{ path: "", updated: "2026-10-19" },
 	{ path: "/privacy", updated: "2026-06-12" },
 	{ path: "/terms", updated: "2026-06-12" },
 	{ path: "/contact", updated: "2026-06-12" },

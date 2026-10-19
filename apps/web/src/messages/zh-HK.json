@@ -5,7 +5,7 @@
 	},
 	"meta": {
 		"title": "Orange Cloud — 一眼看清你的 Cloudflare",
-		"description": "iOS 原生 Cloudflare 管理客戶端：官方 OAuth 安全登入，域名、DNS、流量分析、Workers 即時日誌與 R2 · D1 · KV 儲存，盡在 iPhone 與 iPad。",
+		"description": "原生 Cloudflare 管理客戶端：官方 OAuth 安全登入，管理域名、DNS、流量分析、Workers 日誌與 R2 · D1 · KV 儲存，支援 iPhone、iPad、Android 與 HarmonyOS。",
 		"keywords": "cloudflare,dns,網域,解析,cdn,workers,加速,防火牆,架站,主機,waf,r2,d1,kv,隧道,分析,ssl,憑證,維運"
 	},
 	"header": {
@@ -24,11 +24,16 @@
 		"alt": "Orange Cloud — 為進階用戶打造的開源 Cloudflare 助手 | Product Hunt"
 	},
 	"hero": {
-		"kicker": "為 iPhone、iPad 與 Android 原生打造",
+		"kicker": "為 iPhone、iPad、Android 與 HarmonyOS 原生打造",
 		"title1": "一眼看清你的",
 		"title2": "Cloudflare",
 		"sub": "域名、DNS、流量分析、Workers 日誌與儲存，裝進一片隨晨昏變化的天。官方 OAuth 登入，無需貼上 API Token。",
-		"note": "iOS 17.0+ / Android 9+ · 免費下載，Pro 進階可選"
+		"note": "iOS 17.0+ / Android 9+ / HarmonyOS 6.0+ · 免費下載，Pro 進階可選"
+	},
+	"harmony": {
+		"title": "HarmonyOS 版「橙雲」現已上線",
+		"body": "原生 ArkTS + ArkUI 客戶端已上架華為應用市場。在 HarmonyOS 裝置上管理域名、DNS、Workers、儲存與安全規則。",
+		"cta": "前往華為應用市場"
 	},
 	"phone": {
 		"greetMorning": "早晨，Jiamin",
@@ -119,7 +124,7 @@
 	"cta": {
 		"title": "把 Cloudflare 裝入口袋",
 		"sub": "今晚的天，已經在 App 裡等你。",
-		"requirement": "需要 iOS 17.0+ 或 Android 9+ · 支援 iPhone、iPad 與 Android"
+		"requirement": "需要 iOS 17.0+、Android 9+ 或 HarmonyOS 6.0+"
 	},
 	"sibling": {
 		"eyebrow": "同一位開發者的另一款",

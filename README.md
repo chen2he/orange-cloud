@@ -4,16 +4,18 @@
 
 # Orange Cloud
 
-**A native Cloudflare client for iPhone, iPad & Apple Watch — sign in with OAuth, no API tokens to paste.**
+**A native Cloudflare client for iPhone, iPad, Apple Watch, Android & HarmonyOS — sign in with OAuth, no API tokens to paste.**
 
 <a href="https://apps.apple.com/app/id6779323783"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download Orange Cloud on the App Store" height="54" /></a>
 <a href="https://play.google.com/store/apps/details?id=jiamin.chen.orangecloud"><img src="apps/web/public/play/en.svg" alt="Get Orange Cloud on Google Play" height="54" /></a>
+<a href="https://appgallery.huawei.com/app/detail?id=ltd.zhe.orange_cloud">Get Orange Cloud for HarmonyOS on AppGallery</a>
 
 <a href="https://apps.apple.com/app/id6779323783"><img src="https://o-c.do/api/ranks/badge" alt="Orange Cloud App Store rank" height="20" /></a>
 
 <a href="https://trendshift.io/repositories/53962" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/53962/daily?language=Swift" alt="#3 Swift Repository Of The Day" height="20" /></a>
+<a href="https://atomgit.com/chen2he/orange-cloud"><img src="https://atomgit.com/chen2he/orange-cloud/star/badge.svg" alt="AtomGit Stars" height="20" /></a>
 
-[Website](https://o-c.do) · [Privacy](https://o-c.do/privacy) · [Terms](https://o-c.do/terms) · [TestFlight (beta)](https://testflight.apple.com/join/ZGhbsphj) · [Telegram](https://t.me/orange_cloud_channel) · [Ko-fi](https://ko-fi.com/chen2he)
+[Website](https://o-c.do) · [AtomGit](https://atomgit.com/chen2he/orange-cloud) · [Privacy](https://o-c.do/privacy) · [Terms](https://o-c.do/terms) · [TestFlight (beta)](https://testflight.apple.com/join/ZGhbsphj) · [Telegram](https://t.me/orange_cloud_channel) · [Ko-fi](https://ko-fi.com/chen2he)
 
 [English](#english) | [中文](#中文)
 
@@ -23,7 +25,7 @@
 
 ## English
 
-Orange Cloud is a third-party Cloudflare management app for iPhone, iPad, and Apple Watch, built entirely with Swift and SwiftUI. Unlike other clients, it signs you in through Cloudflare's official **OAuth 2.0 + PKCE** flow — there's no API token to copy and paste. The baseline is iOS 17, with iOS 18 / 26 capabilities layered on progressively on the devices that support them.
+Orange Cloud is a native third-party Cloudflare management app for Apple devices, Android, and HarmonyOS. It signs you in through Cloudflare's official **OAuth 2.0 + PKCE** flow — there's no API token to copy and paste. The iPhone, iPad, and Apple Watch app is built with Swift and SwiftUI, with iOS 17 as its baseline and newer system capabilities added progressively.
 
 <div align="center">
 <img src="apps/web/public/shots/en/01_dashboard.jpg" width="230" alt="Dashboard" />
@@ -31,7 +33,7 @@ Orange Cloud is a third-party Cloudflare management app for iPhone, iPad, and Ap
 <img src="apps/web/public/shots/en/06_workers_tail.jpg" width="230" alt="Workers live tail" />
 </div>
 
-### Features
+### iOS features
 
 - **OAuth 2.0 + PKCE sign-in** with per-scope permission selection, one-tap re-authorization; tokens live in the Keychain only, and multiple Cloudflare accounts can stay signed in side by side.
 - **Domains & Network** — zone list, full DNS record CRUD, Cache Rules, Load Balancing, Bulk Redirects, Purge Cache by URL, Global Traffic Map, one-tap proxy toggle, and zone settings.
@@ -56,6 +58,7 @@ orange-cloud/
 ├── apps/
 │   ├── ios/        # The iOS / iPadOS / watchOS app (Swift / SwiftUI, Xcode project)
 │   ├── android/    # The Android client (Kotlin / Jetpack Compose) — feature-complete, on Google Play
+│   ├── harmonyos/  # The HarmonyOS client (ArkTS / ArkUI) — on AppGallery
 │   └── web/        # Landing page + OAuth callback relay (Next.js on Cloudflare Workers)
 ├── package.json    # pnpm workspaces root
 └── turbo.json
@@ -73,6 +76,12 @@ A native **Kotlin + Jetpack Compose** client lives in [`apps/android/`](apps/and
 - **Android touches** — Material You dynamic color over the daybreak theme, an adaptive two-pane layout for tablets and foldables, home-screen shortcuts, a Quick Settings tile, predictive back, and per-app language — localized in the same 13 languages.
 
 The open-source story matches iOS: the `oss` build flavor unlocks every Pro feature at no cost. Get it on [Google Play](https://play.google.com/store/apps/details?id=jiamin.chen.orangecloud), or download the direct APK.
+
+### HarmonyOS
+
+The native **ArkTS + ArkUI** client lives in [`apps/harmonyos/`](apps/harmonyos/). It is available as **橙云** on [Huawei AppGallery](https://appgallery.huawei.com/app/detail?id=ltd.zhe.orange_cloud) for HarmonyOS 6.0 and later. It uses Cloudflare OAuth 2.0 + PKCE and supports domains and DNS, traffic analytics, Workers and Pages, R2 / D1 / KV storage, WAF and security rules, tunnels, and home-screen service cards. Core features are free; optional Pro subscriptions and a lifetime purchase are offered through Huawei's in-app purchase system.
+
+The repository is also [hosted on AtomGit](https://atomgit.com/chen2he/orange-cloud) for the Chinese open-source community.
 
 ### Community
 
@@ -93,7 +102,7 @@ Full details, including the contribution workflow and CLA, are in [CONTRIBUTING.
 
 ## 中文
 
-Orange Cloud 是一款面向 iPhone、iPad 与 Apple Watch 的 Cloudflare 第三方管理客户端，完全使用 Swift 与 SwiftUI 构建。与其他客户端不同，它通过 Cloudflare 官方 **OAuth 2.0 + PKCE** 流程登录——无需手动复制粘贴 API Token。以 iOS 17 为基线，并在支持的设备上渐进增强 iOS 18 / 26 的新能力。
+Orange Cloud 是一款面向 Apple 设备、Android 与 HarmonyOS 的原生 Cloudflare 第三方管理客户端。它通过 Cloudflare 官方 **OAuth 2.0 + PKCE** 流程登录——无需手动复制粘贴 API Token。其中 iPhone、iPad 与 Apple Watch 版使用 Swift 和 SwiftUI 构建，以 iOS 17 为基线，并在支持的设备上渐进增强新系统能力。
 
 <div align="center">
 <img src="apps/web/public/shots/zh-Hans/01_dashboard.jpg" width="230" alt="概览" />
@@ -101,7 +110,7 @@ Orange Cloud 是一款面向 iPhone、iPad 与 Apple Watch 的 Cloudflare 第三
 <img src="apps/web/public/shots/zh-Hans/06_workers_tail.jpg" width="230" alt="Workers 实时日志" />
 </div>
 
-### 功能
+### iOS 功能
 
 - **OAuth 2.0 + PKCE 登录**，按 scope 勾选授权，支持一键重授权；Token 仅存 Keychain，支持多个 Cloudflare 账号并存切换。
 - **域名与网络**——域名列表、DNS 记录增删改查、缓存规则、负载均衡、批量重定向 (Bulk Redirects)、按 URL 清理缓存、全球流量地图、一键代理开关及域名设置。
@@ -126,6 +135,7 @@ orange-cloud/
 ├── apps/
 │   ├── ios/        # iOS / iPadOS / watchOS App（Swift / SwiftUI，Xcode 工程）
 │   ├── android/    # Android 客户端（Kotlin / Jetpack Compose）——功能完整，已上架 Google Play
+│   ├── harmonyos/  # HarmonyOS 客户端（ArkTS / ArkUI）——已上架华为应用市场
 │   └── web/        # 落地页 + OAuth 回调中转（Next.js on Cloudflare Workers）
 ├── package.json    # pnpm workspaces 根
 └── turbo.json
@@ -143,6 +153,12 @@ orange-cloud/
 - **Android 特色**——晨昏主题之上的 Material You 动态取色、平板与折叠屏自适应双栏、主屏长按快捷、快速设置磁贴、predictive back、每应用语言——同样本地化为 13 种语言。
 
 开源策略与 iOS 一致：`oss` 构建风味零成本解锁全部 Pro 功能。可在 [Google Play](https://play.google.com/store/apps/details?id=jiamin.chen.orangecloud) 下载，也提供直接下载的 APK（Direct Release）。
+
+### 鸿蒙版
+
+原生 **ArkTS + ArkUI** 客户端位于 [`apps/harmonyos/`](apps/harmonyos/)，以「**橙云**」之名上架[华为应用市场](https://appgallery.huawei.com/app/detail?id=ltd.zhe.orange_cloud)，支持 HarmonyOS 6.0 及更高版本。通过 Cloudflare OAuth 2.0 + PKCE 登录，可管理域名与 DNS、流量分析、Workers 与 Pages、R2 / D1 / KV 存储、WAF 与安全规则、隧道等，并提供桌面服务卡片。核心功能免费；Pro 年度订阅与终身买断通过华为应用内支付提供。
+
+项目也在国内 [AtomGit 托管](https://atomgit.com/chen2he/orange-cloud)，方便浏览、Star 与参与贡献。
 
 ### 社区
 

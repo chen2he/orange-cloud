@@ -5,7 +5,7 @@
 	},
 	"meta": {
 		"title": "Orange Cloud — Cloudflare’iniz bir bakışta",
-		"description": "Cloudflare için yerel bir istemci: resmi OAuth oturum açma, alan adları, DNS, trafik analizi, canlı Workers günlükleri ve iPhone, iPad ve Android’de R2 · D1 · KV depolama.",
+		"description": "iPhone, iPad, Android ve HarmonyOS için yerel Cloudflare istemcisi: resmi OAuth, alan adları, DNS, trafik analizi, Workers ve R2 · D1 · KV depolama.",
 		"keywords": "cloudflare,dns,domain,workers,cdn,waf,r2,serverless,analytics,ssl,tunnel,website,devops,kv,d1"
 	},
 	"header": {
@@ -24,11 +24,16 @@
 		"alt": "Orange Cloud — ileri kullanıcılar için açık kaynaklı Cloudflare yardımcısı | Product Hunt"
 	},
 	"hero": {
-		"kicker": "iPhone, iPad ve Android için yerel",
+		"kicker": "iPhone, iPad, Android ve HarmonyOS için yerel",
 		"title1": "Cloudflare’iniz,",
 		"title2": "bir bakışta",
 		"sub": "Alan adları, DNS, analizler, Workers günlükleri ve depolama; günün saatini izleyen bir gökyüzünde. Resmi OAuth oturum açma — API anahtarı yapıştırmak yok.",
-		"note": "iOS 17.0+ / Android 9+ · Ücretsiz indirme, isteğe bağlı Pro"
+		"note": "iOS 17.0+ / Android 9+ / HarmonyOS 6.0+ · Ücretsiz indirme, isteğe bağlı Pro"
+	},
+	"harmony": {
+		"title": "Artık HarmonyOS’ta",
+		"body": "ArkTS + ArkUI ile geliştirilen yerel uygulama Huawei AppGallery’de. HarmonyOS cihazınızda alan adlarını, DNS’i, Workers’ı, depolamayı ve güvenliği yönetin.",
+		"cta": "AppGallery’de görüntüle"
 	},
 	"phone": {
 		"greetMorning": "Günaydın, Jiamin",
@@ -154,7 +159,7 @@
 	"cta": {
 		"title": "Cloudflare’i cebinize koyun",
 		"sub": "Bu geceki gökyüzü uygulamada sizi bekliyor.",
-		"requirement": "iOS 17.0+ veya Android 9+ gerektirir · iPhone, iPad ve Android"
+		"requirement": "iOS 17.0+, Android 9+ veya HarmonyOS 6.0+ gerektirir"
 	},
 	"sibling": {
 		"eyebrow": "Aynı geliştiricinin bir diğer uygulaması",

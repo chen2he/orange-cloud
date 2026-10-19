@@ -6,6 +6,7 @@ import SiteFooter from "@/components/SiteFooter";
 import AppStoreBadge, { TESTFLIGHT_URL, APP_STORE_COMING } from "@/components/AppStoreBadge";
 import HomeRankBadge from "@/components/HomeRankBadge";
 import AndroidBadge from "@/components/AndroidBadge";
+import HarmonyBadge, { APPGALLERY_URL } from "@/components/HarmonyBadge";
 import { getBuyContent } from "@/lib/buy/content";
 import PhoneDemo, { type PhoneStrings } from "@/components/PhoneDemo";
 import HorizonArc from "@/components/HorizonArc";
@@ -106,6 +107,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 									/>
 									{/* Android：大陆 → 官网下载 APK + Google Play；其余 → 仅 Google Play。客户端按 /api/geo 判定。 */}
 									<AndroidBadge locale={locale} strings={buy.download} />
+									<HarmonyBadge locale={locale} />
 								</div>
 								<p className="mt-3 text-[13px] t-tertiary">{t("hero.note")}</p>
 							</Reveal>
@@ -122,6 +124,24 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 						</div>
 						<Reveal index={2} className="justify-self-center">
 							<PhoneDemo locale={locale} s={phoneStrings} />
+						</Reveal>
+					</div>
+				</section>
+
+				{/* —— 鸿蒙版上线 —— */}
+				<section className="sky-band band-morning">
+					<div className="mx-auto max-w-[1120px] px-6 pt-16">
+						<Reveal index={0}>
+							<div className="glass r-island flex flex-col gap-5 p-7 sm:flex-row sm:items-center sm:justify-between sm:p-9">
+								<div>
+									<p className="text-[12px] font-semibold uppercase tracking-[0.15em] t-tertiary">HarmonyOS · AppGallery</p>
+									<h2 className="f-display mt-2 text-[25px] font-bold t-primary sm:text-[30px]">{t("harmony.title")}</h2>
+									<p className="mt-3 max-w-[62ch] text-[15px] leading-relaxed t-secondary">{t("harmony.body")}</p>
+								</div>
+								<a href={APPGALLERY_URL} className="shrink-0 text-[14px] font-semibold no-underline" style={{ color: "var(--oc-orange)" }}>
+									{t("harmony.cta")} →
+								</a>
+							</div>
 						</Reveal>
 					</div>
 				</section>
@@ -415,6 +435,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 									coming={APP_STORE_COMING}
 								/>
 								<AndroidBadge locale={locale} strings={buy.download} />
+								<HarmonyBadge locale={locale} />
 							</div>
 							<p className="mt-5 text-[13px] t-tertiary">{t("cta.requirement")}</p>
 						</Reveal>

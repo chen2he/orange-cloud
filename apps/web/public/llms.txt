@@ -1,11 +1,11 @@
 # Orange Cloud
 
-> Orange Cloud is a native iOS app (iPhone & iPad, iOS 26+) for managing Cloudflare. It signs in through Cloudflare's official OAuth 2.0 + PKCE flow — no API token pasting — and covers domains, DNS records, traffic analytics, Workers with real-time log streaming, R2 / D1 / KV storage, WAF custom rules, and Cloudflare Tunnel status.
+> Orange Cloud is a native Cloudflare management app for iPhone, iPad, Apple Watch, Android, and HarmonyOS. It signs in through Cloudflare's official OAuth 2.0 + PKCE flow — no API token pasting — and covers domains, DNS records, traffic analytics, Workers, R2 / D1 / KV storage, WAF custom rules, and Cloudflare Tunnel status.
 
 Key facts:
 
-- Platform: iOS 26.0 or later, built with Swift and SwiftUI; localized in English, Simplified Chinese, Traditional Chinese (Taiwan), Traditional Chinese (Hong Kong), and Japanese.
-- Authentication: Cloudflare's official OAuth 2.0 with PKCE and per-scope permission selection. Tokens are stored only in the iOS Keychain. The OAuth callback relay on this site forwards the temporary authorization code to the app without storing anything.
+- Platforms: iOS 17.0+ (Swift / SwiftUI), Android 9+ (Kotlin / Jetpack Compose), and HarmonyOS 6.0+ (ArkTS / ArkUI). The iOS and Android apps are localized in 13 languages; the HarmonyOS app is currently in Simplified Chinese.
+- Authentication: Cloudflare's official OAuth 2.0 with PKCE and per-scope permission selection. Tokens are stored on the device. The OAuth callback relay on this site forwards the temporary authorization code to the app without storing anything.
 - Pricing: free tier includes one account with full domain/DNS management and 24-hour analytics; a Pro subscription or one-time purchase unlocks multi-account, storage (R2 / D1 / KV), Workers live tail, WAF, Tunnel, and longer analytics ranges.
 - Open source: the source code is licensed under AGPL-3.0 + Commons Clause; self-compiled builds can unlock all Pro features via the `OPENSOURCE_UNLOCKED` compilation flag.
 - Author: chen2he (https://github.com/chen2he).
@@ -21,8 +21,11 @@ Localized versions are served under locale prefixes, e.g. https://o-c.do/zh-Hans
 
 ## Project
 
-- [GitHub repository](https://github.com/chen2he/orange-cloud): full source code (iOS app + this website), issues, and contribution guide
+- [GitHub repository](https://github.com/chen2he/orange-cloud): source code, issues, and contribution guide
+- [AtomGit repository](https://atomgit.com/chen2he/orange-cloud): source code hosted for the Chinese open-source community
 - [App Store](https://apps.apple.com/app/id6779323783): official build with free tier and optional Pro
+- [Google Play](https://play.google.com/store/apps/details?id=jiamin.chen.orangecloud): Android app
+- [Huawei AppGallery](https://appgallery.huawei.com/app/detail?id=ltd.zhe.orange_cloud): HarmonyOS app (橙云)
 
 ## Notes
 

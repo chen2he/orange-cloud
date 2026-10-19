@@ -32,7 +32,10 @@ export default async function SiteFooter() {
 							),
 						})}
 					</p>
-					<nav className="flex items-center gap-6 text-[13px]">
+					<nav className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px]">
+						<a href="https://atomgit.com/chen2he/orange-cloud" className="link-quiet">
+							AtomGit
+						</a>
 						{(locale === "en" || locale === "zh-Hans") && (
 							<Link href="/guides" className="link-quiet">
 								{guidesLabel}

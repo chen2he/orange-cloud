@@ -5,7 +5,7 @@
 	},
 	"meta": {
 		"title": "Orange Cloud — Cloudflare を、ひと目で",
-		"description": "Cloudflare のための iOS ネイティブクライアント。公式 OAuth ログイン、ドメイン・DNS・トラフィック分析・Workers ライブログ・R2 / D1 / KV ストレージを iPhone と iPad で。",
+		"description": "iPhone・iPad・Android・HarmonyOS 向けのネイティブ Cloudflare クライアント。公式 OAuth ログインで、ドメイン、DNS、アクセス解析、Workers、R2・D1・KV を管理。",
 		"keywords": "cloudflare,dns,ドメイン,cdn,workers,サーバー,セキュリティ,waf,r2,d1,kv,トンネル,分析,キャッシュ,開発"
 	},
 	"header": {
@@ -24,11 +24,16 @@
 		"alt": "Orange Cloud — パワーユーザーのためのオープンソース Cloudflare コンパニオン | Product Hunt"
 	},
 	"hero": {
-		"kicker": "iPhone・iPad・Android のためのネイティブアプリ",
+		"kicker": "iPhone・iPad・Android・HarmonyOS 向けネイティブアプリ",
 		"title1": "Cloudflare を、",
 		"title2": "ひと目で",
 		"sub": "ドメイン、DNS、分析、Workers ログ、ストレージ。空の色とともに移ろう UI に、すべてが収まる。公式 OAuth ログインで API トークンの貼り付けは不要。",
-		"note": "iOS 17.0+ / Android 9+ · 無料ダウンロード、Pro はお好みで"
+		"note": "iOS 17.0+ / Android 9+ / HarmonyOS 6.0+ · 無料ダウンロード、Pro はお好みで"
+	},
+	"harmony": {
+		"title": "HarmonyOS 版を公開しました",
+		"body": "ArkTS + ArkUI で開発したネイティブアプリ「橙云」が Huawei AppGallery で公開中。ドメイン、DNS、Workers、ストレージ、セキュリティを管理できます。",
+		"cta": "AppGallery で見る"
 	},
 	"phone": {
 		"greetMorning": "おはようございます",
@@ -119,7 +124,7 @@
 	"cta": {
 		"title": "Cloudflare をポケットに",
 		"sub": "今夜の空は、もうアプリの中で待っています。",
-		"requirement": "iOS 17.0+ または Android 9+ が必要 · iPhone / iPad / Android 対応"
+		"requirement": "iOS 17.0+、Android 9+、または HarmonyOS 6.0+ が必要"
 	},
 	"sibling": {
 		"eyebrow": "同じ開発者のもうひとつの App",
