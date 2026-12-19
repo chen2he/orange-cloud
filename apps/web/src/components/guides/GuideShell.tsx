@@ -5,6 +5,8 @@ import SiteFooter from "@/components/SiteFooter";
 import HorizonArc from "@/components/HorizonArc";
 import Stars from "@/components/Stars";
 import { APP_STORE_URL } from "@/components/AppStoreBadge";
+import { getNotice } from "@/lib/notice/content";
+import { APP_STORE_AVAILABLE } from "@/lib/site/availability";
 import { GUIDE_LOCALE, type GuideLocale } from "@/lib/guides/guides";
 
 export type RelatedLink = {
@@ -152,9 +154,15 @@ export default function GuideShell({
 						<div className="glass r-island p-7 sm:p-8">
 							<h2 className="f-display text-[22px] font-bold t-primary">{copy.appTitle}</h2>
 							<p className="mt-2.5 text-[15px] leading-relaxed t-secondary">{copy.appBody}</p>
-							<a href={APP_STORE_URL} className="cta-store mt-6 text-[15px]">
-								{copy.appCta}
-							</a>
+							{APP_STORE_AVAILABLE ? (
+								<a href={APP_STORE_URL} className="cta-store mt-6 text-[15px]">
+									{copy.appCta}
+								</a>
+							) : (
+								<a href={locale === "en" ? "/notice" : `/${locale}/notice`} className="cta-store mt-6 text-[15px]">
+									{getNotice(locale).formH}
+								</a>
+							)}
 						</div>
 					</div>
 					<div className="relative mt-12">

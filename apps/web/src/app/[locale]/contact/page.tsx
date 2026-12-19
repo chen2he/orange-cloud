@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import { SUPPORT_EMAIL } from "@/lib/site/urls";
 
-const EMAIL = "support@zhe.ltd";
 
 export async function generateMetadata({
 	params,
@@ -30,7 +30,7 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
 
 				{/* 邮箱主卡：整卡点击直接拉起邮件 */}
 				<a
-					href={`mailto:${EMAIL}`}
+					href={`mailto:${SUPPORT_EMAIL}`}
 					className="glass r-island mt-8 flex items-center gap-4 p-5 no-underline transition-transform duration-150 ease-out hover:scale-[1.01] active:scale-[0.99] sm:gap-5 sm:p-6"
 				>
 					<span
@@ -45,7 +45,7 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
 					<span className="min-w-0 flex-1">
 						<span className="block text-[13px] t-secondary">{t("emailLabel")}</span>
 						<span className="f-display block break-all text-[17px] font-semibold t-primary sm:text-[23px]">
-							{EMAIL}
+							{SUPPORT_EMAIL}
 						</span>
 					</span>
 					<svg className="flex-none t-tertiary" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

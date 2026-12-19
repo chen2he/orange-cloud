@@ -3,6 +3,9 @@ import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
+import NoticeBanner from "@/components/NoticeBanner";
+import { APP_STORE_URL } from "@/components/AppStoreBadge";
+import { APP_STORE_AVAILABLE } from "@/lib/site/availability";
 import "../globals.css";
 import Script from "next/script";
 
@@ -98,16 +101,14 @@ export async function generateMetadata({
 			description: t("description"),
 			images: [ogImage],
 		},
-		itunes: {
-			appId: "6779323783",
-		},
-		appLinks: {
-			ios: {
-				app_name: "Orange Cloud",
-				url: "https://apps.apple.com/app/id6779323783",
-				app_store_id: "6779323783"
-			}
-		},
+		...(APP_STORE_AVAILABLE
+			? {
+					itunes: { appId: "6779323783" },
+					appLinks: {
+						ios: { app_name: "Orange Cloud", url: APP_STORE_URL, app_store_id: "6779323783" },
+					},
+				}
+			: {}),
 		keywords: t("keywords").split(",").map((keyword: string) => keyword.trim()),
 	};
 }
@@ -136,7 +137,7 @@ export default async function LocaleLayout({
 		applicationCategory: "DeveloperApplication",
 		description: t("description"),
 		url: SITE_URL,
-		downloadUrl: "https://apps.apple.com/app/id6779323783",
+		...(APP_STORE_AVAILABLE ? { downloadUrl: APP_STORE_URL } : {}),
 		offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
 		author: {
 			"@type": "Person",
@@ -159,7 +160,10 @@ export default async function LocaleLayout({
 					type="application/ld+json"
 					dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
 				/>
-				<NextIntlClientProvider>{children}</NextIntlClientProvider>
+				<NextIntlClientProvider>
+					<NoticeBanner locale={locale} />
+					{children}
+				</NextIntlClientProvider>
 			</body>
 		</html>
 	);

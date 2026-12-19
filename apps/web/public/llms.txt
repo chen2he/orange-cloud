@@ -2,6 +2,8 @@
 
 > Orange Cloud is a native Cloudflare management app for iPhone, iPad, Apple Watch, Android, and HarmonyOS. It signs in through Cloudflare's official OAuth 2.0 + PKCE flow — no API token pasting — and covers domains, DNS records, traffic analytics, Workers, R2 / D1 / KV storage, WAF custom rules, and Cloudflare Tunnel status.
 
+Availability (December 2026): Orange Cloud is currently not available on the App Store or Google Play. See [the notice](https://o-c.do/notice) for the reasons, refund options, and a sign-up for news about the new app.
+
 Key facts:
 
 - Platforms: iOS 17.0+ (Swift / SwiftUI), Android 9+ (Kotlin / Jetpack Compose), and HarmonyOS 6.0+ (ArkTS / ArkUI). The iOS and Android apps are localized in 13 languages; the HarmonyOS app is currently in Simplified Chinese.
@@ -15,6 +17,7 @@ Key facts:
 - [Home](https://o-c.do/): product overview, feature tour, screenshots, free vs Pro comparison
 - [Privacy Policy](https://o-c.do/privacy): what data the app touches and what never leaves the device
 - [Terms of Service](https://o-c.do/terms): usage terms for the official build
+- [Availability notice](https://o-c.do/notice): store removals, refunds, and what comes next
 - [Contact](https://o-c.do/contact): support contact
 
 Localized versions are served under locale prefixes, e.g. https://o-c.do/zh-Hans (简体中文), /zh-Hant (繁體中文・台灣), /zh-HK (繁體中文・香港), /ja (日本語). English is the default at the root path.
@@ -23,8 +26,6 @@ Localized versions are served under locale prefixes, e.g. https://o-c.do/zh-Hans
 
 - [GitHub repository](https://github.com/chen2he/orange-cloud): source code, issues, and contribution guide
 - [AtomGit repository](https://atomgit.com/chen2he/orange-cloud): source code hosted for the Chinese open-source community
-- [App Store](https://apps.apple.com/app/id6779323783): official build with free tier and optional Pro
-- [Google Play](https://play.google.com/store/apps/details?id=jiamin.chen.orangecloud): Android app
 - [Huawei AppGallery](https://appgallery.huawei.com/app/detail?id=ltd.zhe.orange_cloud): HarmonyOS app (橙云)
 
 ## Notes

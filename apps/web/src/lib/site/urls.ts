@@ -10,6 +10,7 @@ import { GUIDE_LOCALES, guidePath, guidesFor } from "../guides/guides";
 
 export const SITE_URL = "https://o-c.do";
 export const SITE_HOST = "o-c.do";
+export const SUPPORT_EMAIL = "support@zhe.ltd";
 
 export type SiteUrlEntry = {
 	url: string;
@@ -25,8 +26,9 @@ export type SiteUrlEntry = {
  * 既不真实，也没法用来判断该不该推送 IndexNow。
  */
 const STATIC_PAGES: { path: string; updated: string }[] = [
-	{ path: "", updated: "2026-10-19" },
-	{ path: "/privacy", updated: "2026-06-12" },
+	{ path: "", updated: "2026-12-19" },
+	{ path: "/notice", updated: "2026-12-19" },
+	{ path: "/privacy", updated: "2026-12-19" },
 	{ path: "/terms", updated: "2026-06-12" },
 	{ path: "/contact", updated: "2026-06-12" },
 ];

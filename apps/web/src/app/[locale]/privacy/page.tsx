@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import { getNotice } from "@/lib/notice/content";
 
 export async function generateMetadata({
 	params,
@@ -17,7 +18,9 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
 	const { locale } = await params;
 	setRequestLocale(locale);
 	const t = await getTranslations("privacy");
-	const sections = t.raw("sections") as Array<{ h: string; p: string }>;
+	const notice = getNotice(locale);
+	const [collection, ...rest] = t.raw("sections") as Array<{ h: string; p: string }>;
+	const sections = [collection, { h: notice.privacyH, p: notice.privacyP }, ...rest];
 
 	return (
 		<div className="theme-light sky-band band-dawn dawn-glow flex min-h-screen flex-col overflow-x-clip">
@@ -36,7 +39,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
 						</section>
 					))}
 				</div>
-				<p className="mt-6 text-[13px] t-tertiary">{t("updated")}</p>
+				<p className="mt-6 text-[13px] t-tertiary">{notice.privacyUpdated}</p>
 			</main>
 			<SiteFooter />
 		</div>

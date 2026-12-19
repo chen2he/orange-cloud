@@ -1,6 +1,9 @@
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { shotLocale } from "@/i18n/routing";
+import { Link } from "@/i18n/navigation";
+import { getNotice } from "@/lib/notice/content";
+import { APP_STORE_AVAILABLE } from "@/lib/site/availability";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import AppStoreBadge, { TESTFLIGHT_URL, APP_STORE_COMING } from "@/components/AppStoreBadge";
@@ -42,6 +45,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 	const t = await getTranslations();
 	const shots = shotLocale(locale);
 	const buy = getBuyContent(locale);
+	const notice = getNotice(locale);
 
 	const phoneStrings = t.raw("phone") as PhoneStrings;
 	const trustCards = t.raw("trust.cards") as Array<{ t: string; b: string }>;
@@ -100,25 +104,32 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 							</Reveal>
 							<Reveal index={3}>
 								<div className="mt-8 flex flex-wrap items-start gap-4">
-									<AppStoreBadge
-										locale={locale}
-										alt={t("badge.alt")}
-										comingLabel={t("badge.comingLabel")}
-										coming={APP_STORE_COMING}
-									/>
+									{APP_STORE_AVAILABLE && (
+										<AppStoreBadge
+											locale={locale}
+											alt={t("badge.alt")}
+											comingLabel={t("badge.comingLabel")}
+											coming={APP_STORE_COMING}
+										/>
+									)}
 									{/* Android：大陆 → 官网下载 APK + Google Play；其余 → 仅 Google Play。客户端按 /api/geo 判定。 */}
 									<AndroidBadge locale={locale} strings={buy.download} />
 									<HarmonyBadge locale={locale} />
+									<Link href="/notice" className="cta-store" style={{ fontSize: "15px", padding: "11px 24px" }}>
+										{notice.formH}
+									</Link>
 								</div>
-								<p className="mt-3 text-[13px] t-tertiary">{t("hero.note")}</p>
+								<p className="mt-3 text-[13px] t-tertiary">{APP_STORE_AVAILABLE ? t("hero.note") : notice.heroNote}</p>
 							</Reveal>
 							{/* 按访客 IP 所在地区展示当前 App Store 排名（未上榜/非追踪地区不渲染）。 */}
-							<HomeRankBadge
-								className="mt-5"
-								locale={locale}
-								badgeTemplate={t.raw("rank.badge")}
-								ariaLabel={t("rank.ariaLabel")}
-							/>
+							{APP_STORE_AVAILABLE && (
+								<HomeRankBadge
+									className="mt-5"
+									locale={locale}
+									badgeTemplate={t.raw("rank.badge")}
+									ariaLabel={t("rank.ariaLabel")}
+								/>
+							)}
 							<Reveal index={4}>
 								<HorizonArc className="mt-10 max-w-[520px]" />
 							</Reveal>
@@ -342,28 +353,30 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 							<div className="flex flex-wrap items-end justify-between gap-6">
 								<div>
 									<h2 className="f-display text-[32px] font-bold t-primary sm:text-[38px]">{t("changelog.title")}</h2>
-									<p className="mt-3 max-w-[52ch] text-[16px] t-secondary">{t("changelog.sub")}</p>
+									<p className="mt-3 max-w-[52ch] text-[16px] t-secondary">{APP_STORE_AVAILABLE ? t("changelog.sub") : notice.changelogSub}</p>
 								</div>
-								<a
-									href={TESTFLIGHT_URL}
-									target="_blank"
-									rel="noopener noreferrer"
-									className="inline-flex shrink-0 items-center gap-2 rounded-[12px] px-5 py-2.5 text-[15px] font-semibold text-white no-underline transition-transform duration-150 ease-out hover:scale-[1.03] active:scale-[0.97]"
-									style={{ background: "var(--oc-orange)" }}
-								>
-									<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-										<path d="M21.7 2.3a1 1 0 0 0-1.1-.2L3.1 9.1a1 1 0 0 0 .2 1.9l7.7 1.5 1.5 7.7a1 1 0 0 0 1.9.2L21.9 3.4a1 1 0 0 0-.2-1.1z" />
-									</svg>
-									{t("changelog.tfButton")}
-								</a>
+								{APP_STORE_AVAILABLE && (
+									<a
+										href={TESTFLIGHT_URL}
+										target="_blank"
+										rel="noopener noreferrer"
+										className="inline-flex shrink-0 items-center gap-2 rounded-[12px] px-5 py-2.5 text-[15px] font-semibold text-white no-underline transition-transform duration-150 ease-out hover:scale-[1.03] active:scale-[0.97]"
+										style={{ background: "var(--oc-orange)" }}
+									>
+										<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+											<path d="M21.7 2.3a1 1 0 0 0-1.1-.2L3.1 9.1a1 1 0 0 0 .2 1.9l7.7 1.5 1.5 7.7a1 1 0 0 0 1.9.2L21.9 3.4a1 1 0 0 0-.2-1.1z" />
+										</svg>
+										{t("changelog.tfButton")}
+									</a>
+								)}
 							</div>
 						</Reveal>
 
 						<ChangelogTabs
 							ios={iosReleases}
 							android={androidReleases}
-							iosNote={t("changelog.tfNote")}
-							androidSoon={t("changelog.androidSoon")}
+							iosNote={APP_STORE_AVAILABLE ? t("changelog.tfNote") : ""}
+							androidSoon={APP_STORE_AVAILABLE ? t("changelog.androidSoon") : notice.heroNote}
 							statusInReview={t("changelog.statusInReview")}
 							labelIOS="iOS"
 							labelAndroid="Android"
@@ -461,16 +474,21 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 						</Reveal>
 						<Reveal index={2}>
 							<div className="mt-9 flex flex-col items-center gap-4">
-								<AppStoreBadge
-									locale={locale}
-									alt={t("badge.alt")}
-									comingLabel={t("badge.comingLabel")}
-									coming={APP_STORE_COMING}
-								/>
+								{APP_STORE_AVAILABLE && (
+									<AppStoreBadge
+										locale={locale}
+										alt={t("badge.alt")}
+										comingLabel={t("badge.comingLabel")}
+										coming={APP_STORE_COMING}
+									/>
+								)}
 								<AndroidBadge locale={locale} strings={buy.download} />
 								<HarmonyBadge locale={locale} variant="white" />
+								<Link href="/notice" className="cta-store" style={{ fontSize: "15px", padding: "11px 24px" }}>
+									{notice.formH}
+								</Link>
 							</div>
-							<p className="mt-5 text-[13px] t-tertiary">{t("cta.requirement")}</p>
+							<p className="mt-5 text-[13px] t-tertiary">{APP_STORE_AVAILABLE ? t("cta.requirement") : notice.heroNote}</p>
 						</Reveal>
 					</div>
 					<div className="relative mt-14">

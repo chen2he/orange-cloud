@@ -107,7 +107,7 @@ export default function ChangelogTabs({
 							))}
 						</div>
 					</div>
-					{tab === "ios" && (
+					{tab === "ios" && iosNote && (
 						<p className="mt-6 text-[12px] t-tertiary" style={{ marginLeft: "2.5rem" }}>
 							{iosNote}
 						</p>

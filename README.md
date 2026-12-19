@@ -6,20 +6,42 @@
 
 **A native Cloudflare client for iPhone, iPad, Apple Watch, Android & HarmonyOS — sign in with OAuth, no API tokens to paste.**
 
-<a href="https://apps.apple.com/app/id6779323783"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download Orange Cloud on the App Store" height="54" /></a>
-<a href="https://play.google.com/store/apps/details?id=jiamin.chen.orangecloud"><img src="apps/web/public/play/en.svg" alt="Get Orange Cloud on Google Play" height="54" /></a>
 <a href="https://appgallery.huawei.com/app/detail?id=ltd.zhe.orange_cloud"><img src="apps/web/public/appgallery/black.png" alt="Get Orange Cloud for HarmonyOS on AppGallery" height="54" /></a>
-
-<a href="https://apps.apple.com/app/id6779323783"><img src="https://o-c.do/api/ranks/badge" alt="Orange Cloud App Store rank" height="20" /></a>
 
 <a href="https://trendshift.io/repositories/53962" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/53962/daily?language=Swift" alt="#3 Swift Repository Of The Day" height="20" /></a>
 <a href="https://atomgit.com/chen2he/orange-cloud"><img src="https://atomgit.com/chen2he/orange-cloud/star/badge.svg" alt="AtomGit Stars" height="20" /></a>
 
-[Website](https://o-c.do) · [AtomGit](https://atomgit.com/chen2he/orange-cloud) · [Privacy](https://o-c.do/privacy) · [Terms](https://o-c.do/terms) · [TestFlight (beta)](https://testflight.apple.com/join/ZGhbsphj) · [Telegram](https://t.me/orange_cloud_channel) · [Ko-fi](https://ko-fi.com/chen2he)
+[Website](https://o-c.do) · [AtomGit](https://atomgit.com/chen2he/orange-cloud) · [Privacy](https://o-c.do/privacy) · [Terms](https://o-c.do/terms) · [Telegram](https://t.me/orange_cloud_channel) · [Ko-fi](https://ko-fi.com/chen2he)
 
 [English](#english) | [中文](#中文)
 
 </div>
+
+> [!IMPORTANT]
+> **Orange Cloud is currently unavailable on the App Store and Google Play** (December 19, 2026)
+>
+> - **App Store:** Apple has terminated our developer account, citing section 3.2(f) of the Apple Developer Program License Agreement. We appealed, but Apple did not give us a specific reason.
+> - **Google Play:** the app was removed after Orange, the French telecom operator, repeatedly complained that our app's name contains the word "Orange" and infringes its trademark. We had explained that "Orange Cloud" refers only to Cloudflare's proxy service, which Cloudflare shows as an orange cloud icon.
+> - **Refunds:** the stores do not give us buyers' contact details, so we cannot reach you individually. Please request a refund from [Apple](https://reportaproblem.apple.com/) or [Google Play](https://support.google.com/googleplay/answer/15574897) yourself, and check that any subscription is cancelled. Purchases made on our website are not affected; we will email those users.
+> - **What's next:** Orange Cloud will be transferred to a new company and, after a thorough redesign, released again with a new name, icon and app identifier.
+> - **Already paid on the App Store or Google Play?** You are welcome to email your proof of purchase to [support@zhe.ltd](mailto:support@zhe.ltd). Once the new app is released, we will send you a redemption code. This also applies if you have already received a refund. Please hide payment card details.
+>
+> We sincerely apologize that we cannot continue to provide the service to you for now.
+>
+> **[Read the full notice and sign up to hear when the new app is out →](https://o-c.do/notice)**
+
+> [!IMPORTANT]
+> **Orange Cloud 目前已从 App Store 和 Google Play 下架**（2026 年 12 月 19 日）
+>
+> - **App Store：** Apple 依据《Apple Developer Program 许可协议》第 3.2(f) 条终止了我们的开发者账户。我们提出过申诉，但 Apple 没有给出具体原因。
+> - **Google Play：** 法国电信运营商 Orange 多次投诉，称我们的应用名称包含「Orange」一词，侵犯了他们的商标，应用因此被下架。我们此前已作出解释：「Orange Cloud」仅指 Cloudflare 的代理（Proxy）服务，它在 Cloudflare 中以橙色云朵图标表示。
+> - **退款：** 商店不会向我们提供购买者的联系方式，我们无法逐一通知。请自行向 [Apple](https://reportaproblem.apple.com/) 或 [Google Play](https://support.google.com/googleplay/answer/15574897) 申请退款，并确认订阅已取消。在官网购买的用户不受影响，我们会通过邮件通知。
+> - **后续安排：** Orange Cloud 将转让给一家新公司，在彻底改版后以新的名称、图标和应用标识重新上架。
+> - **曾在 App Store 或 Google Play 付费？** 欢迎将购买凭证发送至 [support@zhe.ltd](mailto:support@zhe.ltd)，新应用上架后，我们会为你提供兑换码。即使你已经获得退款，也同样可以领取。请遮住银行卡信息。
+>
+> 对于目前无法继续为你提供服务，我们致以诚挚的歉意。
+>
+> **[查看完整说明，并登记新应用上架通知 →](https://o-c.do/zh-Hans/notice)**
 
 ---
 
@@ -47,7 +69,7 @@ Orange Cloud is a native third-party Cloudflare management app for Apple devices
 
 ### Free, Pro, and open source
 
-The app is free with a single account and the complete Domains / DNS toolset. A Pro subscription — or a one-time purchase — in the official App Store build unlocks multiple accounts, the Storage tab (R2 / D1 / KV), live Workers logs, WAF, Tunnel, Snippets, and 7-day / 30-day analytics. Every Home Screen and Lock Screen widget, the Apple Watch app, and all Siri shortcuts stay free.
+The app is free with a single account and the complete Domains / DNS toolset. A Pro subscription — or a one-time purchase — in the official build unlocks multiple accounts, the Storage tab (R2 / D1 / KV), live Workers logs, WAF, Tunnel, Snippets, and 7-day / 30-day analytics. Every Home Screen and Lock Screen widget, the Apple Watch app, and all Siri shortcuts stay free.
 
 This repository is licensed under **AGPL-3.0 + Commons Clause**. You're free to build the app for yourself — adding the `OPENSOURCE_UNLOCKED` compilation condition unlocks **every** Pro feature in your own build at no cost. The Commons Clause only forbids selling the software commercially; everything else the AGPL allows. See [LICENSE](LICENSE), [TRADEMARK.md](TRADEMARK.md), and [CLA.md](CLA.md) for the details.
 
@@ -57,7 +79,7 @@ This repository is licensed under **AGPL-3.0 + Commons Clause**. You're free to 
 orange-cloud/
 ├── apps/
 │   ├── ios/        # The iOS / iPadOS / watchOS app (Swift / SwiftUI, Xcode project)
-│   ├── android/    # The Android client (Kotlin / Jetpack Compose) — feature-complete, on Google Play
+│   ├── android/    # The Android client (Kotlin / Jetpack Compose) — feature-complete
 │   ├── harmonyos/  # The HarmonyOS client (ArkTS / ArkUI) — on AppGallery
 │   └── web/        # Landing page + OAuth callback relay (Next.js on Cloudflare Workers)
 ├── package.json    # pnpm workspaces root
@@ -75,7 +97,7 @@ A native **Kotlin + Jetpack Compose** client lives in [`apps/android/`](apps/and
 - **Security & Zero Trust** — WAF custom rules (create / toggle / delete), Domain Security, and Cloudflare Tunnel.
 - **Android touches** — Material You dynamic color over the daybreak theme, an adaptive two-pane layout for tablets and foldables, home-screen shortcuts, a Quick Settings tile, predictive back, and per-app language — localized in the same 13 languages.
 
-The open-source story matches iOS: the `oss` build flavor unlocks every Pro feature at no cost. Get it on [Google Play](https://play.google.com/store/apps/details?id=jiamin.chen.orangecloud), or download the direct APK.
+The open-source story matches iOS: the `oss` build flavor unlocks every Pro feature at no cost.
 
 ### HarmonyOS
 
@@ -128,7 +150,7 @@ Orange Cloud 是一款面向 Apple 设备、Android 与 HarmonyOS 的原生 Clou
 
 ### 免费、Pro 与开源
 
-App 免费版支持单账号与完整的域名 / DNS 功能。在 App Store 官方版中，Pro 订阅（或一次性买断）可解锁多账号、存储 Tab（R2 / D1 / KV）、Workers 实时日志、WAF、隧道、Snippets，以及 7 天 / 30 天流量分析。所有主屏与锁屏小组件、Apple Watch App 以及全部 Siri 捷径始终免费。
+App 免费版支持单账号与完整的域名 / DNS 功能。在官方版中，Pro 订阅（或一次性买断）可解锁多账号、存储 Tab（R2 / D1 / KV）、Workers 实时日志、WAF、隧道、Snippets，以及 7 天 / 30 天流量分析。所有主屏与锁屏小组件、Apple Watch App 以及全部 Siri 捷径始终免费。
 
 本仓库采用 **AGPL-3.0 + Commons Clause** 许可：自行编译自用完全自由——为自编译构建添加 `OPENSOURCE_UNLOCKED` 编译条件，即可零成本解锁**全部** Pro 功能。Commons Clause 仅限制将本软件用于商业销售，AGPL 允许的其余权利不受影响。详见 [LICENSE](LICENSE)、[TRADEMARK.md](TRADEMARK.md) 与 [CLA.md](CLA.md)。
 
@@ -138,7 +160,7 @@ App 免费版支持单账号与完整的域名 / DNS 功能。在 App Store 官�
 orange-cloud/
 ├── apps/
 │   ├── ios/        # iOS / iPadOS / watchOS App（Swift / SwiftUI，Xcode 工程）
-│   ├── android/    # Android 客户端（Kotlin / Jetpack Compose）——功能完整，已上架 Google Play
+│   ├── android/    # Android 客户端（Kotlin / Jetpack Compose）——功能完整
 │   ├── harmonyos/  # HarmonyOS 客户端（ArkTS / ArkUI）——已上架华为应用市场
 │   └── web/        # 落地页 + OAuth 回调中转（Next.js on Cloudflare Workers）
 ├── package.json    # pnpm workspaces 根
@@ -156,7 +178,7 @@ orange-cloud/
 - **安全与 Zero Trust**——WAF 自定义规则（完整编辑器）、域名安全配置与 Cloudflare 隧道。
 - **Android 特色**——晨昏主题之上的 Material You 动态取色、平板与折叠屏自适应双栏、主屏长按快捷、快速设置磁贴、predictive back、每应用语言——同样本地化为 13 种语言。
 
-开源策略与 iOS 一致：`oss` 构建风味零成本解锁全部 Pro 功能。可在 [Google Play](https://play.google.com/store/apps/details?id=jiamin.chen.orangecloud) 下载，也提供直接下载的 APK（Direct Release）。
+开源策略与 iOS 一致：`oss` 构建风味零成本解锁全部 Pro 功能。
 
 ### 鸿蒙版
 
