@@ -23,7 +23,7 @@
 > - **App Store:** Apple has terminated our developer account, citing section 3.2(f) of the Apple Developer Program License Agreement. We appealed, but Apple did not give us a specific reason.
 > - **Google Play:** the app was removed after Orange, the French telecom operator, repeatedly complained that our app's name contains the word "Orange" and infringes its trademark. We had explained that "Orange Cloud" refers only to Cloudflare's proxy service, which Cloudflare shows as an orange cloud icon.
 > - **Refunds:** the stores do not give us buyers' contact details, so we cannot reach you individually. Please request a refund from [Apple](https://reportaproblem.apple.com/) or [Google Play](https://support.google.com/googleplay/answer/15574897) yourself, and check that any subscription is cancelled. Purchases made on our website are not affected; we will email those users.
-> - **What's next:** Orange Cloud will be transferred to a new company and, after a thorough redesign, released again with a new name, icon and app identifier.
+> - **What's next (updated December 27, 2026):** our plans have changed. Orange Cloud will not be transferred to another company, and we no longer plan to bring it back to the App Store. If you want to manage Cloudflare from your iPhone, we suggest [c0nsole](https://c0nsole.com), now in TestFlight beta. It is a separate, closed-source app written from scratch by All Right LLC, not a new version of Orange Cloud, and its code is not in this repository.
 > - **Already paid on the App Store or Google Play?** You are welcome to email your proof of purchase to [support@zhe.ltd](mailto:support@zhe.ltd). Once the new app is released, we will send you a redemption code. This also applies if you have already received a refund. Please hide payment card details.
 >
 > We sincerely apologize that we cannot continue to provide the service to you for now.
@@ -36,7 +36,7 @@
 > - **App Store：** Apple 依据《Apple Developer Program 许可协议》第 3.2(f) 条终止了我们的开发者账户。我们提出过申诉，但 Apple 没有给出具体原因。
 > - **Google Play：** 法国电信运营商 Orange 多次投诉，称我们的应用名称包含「Orange」一词，侵犯了他们的商标，应用因此被下架。我们此前已作出解释：「Orange Cloud」仅指 Cloudflare 的代理（Proxy）服务，它在 Cloudflare 中以橙色云朵图标表示。
 > - **退款：** 商店不会向我们提供购买者的联系方式，我们无法逐一通知。请自行向 [Apple](https://reportaproblem.apple.com/) 或 [Google Play](https://support.google.com/googleplay/answer/15574897) 申请退款，并确认订阅已取消。在官网购买的用户不受影响，我们会通过邮件通知。
-> - **后续安排：** Orange Cloud 将转让给一家新公司，在彻底改版后以新的名称、图标和应用标识重新上架。
+> - **后续安排（2026 年 12 月 27 日更新）：** 安排有所调整。Orange Cloud 不会转让给其他公司，我们也不再计划让它重新上架 App Store。如果你想在 iPhone 上管理 Cloudflare，推荐使用 [c0nsole](https://c0nsole.com/zh-Hans)，目前正在进行 TestFlight 测试。它是 All Right LLC 从零开发的一款独立的闭源应用，不是 Orange Cloud 的新版本，代码也不在本仓库中。
 > - **曾在 App Store 或 Google Play 付费？** 欢迎将购买凭证发送至 [support@zhe.ltd](mailto:support@zhe.ltd)，新应用上架后，我们会为你提供兑换码。即使你已经获得退款，也同样可以领取。请遮住银行卡信息。
 >
 > 对于目前无法继续为你提供服务，我们致以诚挚的歉意。

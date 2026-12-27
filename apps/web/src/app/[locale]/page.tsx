@@ -4,6 +4,7 @@ import { shotLocale } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
 import { getNotice } from "@/lib/notice/content";
 import { APP_STORE_AVAILABLE } from "@/lib/site/availability";
+import { c0nsoleUrl } from "@/lib/site/urls";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import AppStoreBadge, { TESTFLIGHT_URL, APP_STORE_COMING } from "@/components/AppStoreBadge";
@@ -118,6 +119,15 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 									<Link href="/notice" className="cta-store" style={{ fontSize: "15px", padding: "11px 24px" }}>
 										{notice.formH}
 									</Link>
+									<a
+										href={c0nsoleUrl(locale)}
+										target="_blank"
+										rel="noopener noreferrer"
+										className="cta-store"
+										style={{ fontSize: "15px", padding: "11px 24px" }}
+									>
+										{notice.c0Link}
+									</a>
 								</div>
 								<p className="mt-3 text-[13px] t-tertiary">{APP_STORE_AVAILABLE ? t("hero.note") : notice.heroNote}</p>
 							</Reveal>

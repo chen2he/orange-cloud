@@ -7,7 +7,7 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import LaunchSignupForm from "@/components/LaunchSignupForm";
 import { getNotice } from "@/lib/notice/content";
-import { SUPPORT_EMAIL, localeUrl } from "@/lib/site/urls";
+import { SUPPORT_EMAIL, c0nsoleUrl, localeUrl } from "@/lib/site/urls";
 
 const APPLE_REFUND_URL = "https://reportaproblem.apple.com/";
 const PLAY_REFUND_URL = "https://support.google.com/googleplay/answer/15574897";
@@ -86,6 +86,17 @@ export default async function NoticePage({ params }: { params: Promise<{ locale:
 					</Card>
 					<Card title={n.nextH}>
 						<p className={body}>{n.nextP}</p>
+						<p className="mt-3 text-[15px]">
+							<a
+								href={c0nsoleUrl(locale)}
+								target="_blank"
+								rel="noopener noreferrer"
+								className="font-semibold underline underline-offset-2"
+								style={{ color: "var(--oc-orange-pressed)" }}
+							>
+								{n.c0Link}
+							</a>
+						</p>
 						<p className={body}>{n.nextPaid}</p>
 						<p className="mt-3 text-[15px]">
 							<a href={PROOF_MAILTO} className="font-semibold underline underline-offset-2" style={{ color: "var(--oc-orange-pressed)" }}>
