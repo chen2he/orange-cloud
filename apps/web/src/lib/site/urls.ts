@@ -12,6 +12,15 @@ export const SITE_URL = "https://o-c.do";
 export const SITE_HOST = "o-c.do";
 export const SUPPORT_EMAIL = "support@zhe.ltd";
 
+// c0nsole：All Right LLC 的独立 iPhone 应用，本站只做单向外链（见 /notice）。它只有英文、简体、繁体三套页面。
+const C0NSOLE_URL = "https://c0nsole.com";
+const C0NSOLE_PATHS: Record<string, string> = { "zh-Hans": "/zh-Hans", "zh-Hant": "/zh-Hant", "zh-HK": "/zh-Hant" };
+
+/** 按本站语言给出 c0nsole 对应语言的首页，其余语言落到英文。 */
+export function c0nsoleUrl(locale: string): string {
+	return `${C0NSOLE_URL}${C0NSOLE_PATHS[locale] ?? ""}`;
+}
+
 export type SiteUrlEntry = {
 	url: string;
 	/** 内容版本 'YYYY-MM-DD'：sitemap 的 lastmod + IndexNow 的变更判定 */
@@ -26,9 +35,9 @@ export type SiteUrlEntry = {
  * 既不真实，也没法用来判断该不该推送 IndexNow。
  */
 const STATIC_PAGES: { path: string; updated: string }[] = [
-	{ path: "", updated: "2026-12-19" },
-	{ path: "/notice", updated: "2026-12-19" },
-	{ path: "/privacy", updated: "2026-12-19" },
+	{ path: "", updated: "2026-12-27" },
+	{ path: "/notice", updated: "2026-12-27" },
+	{ path: "/privacy", updated: "2026-12-27" },
 	{ path: "/terms", updated: "2026-06-12" },
 	{ path: "/contact", updated: "2026-06-12" },
 ];
